@@ -68,7 +68,7 @@ const Reports: React.FC = () => {
     // Run immediately on mount
     updateRates();
 
-    const interval = setInterval(updateRates, 600000);
+    const interval = setInterval(updateRates, 1000);
 
     return () => {
       isMounted = false;

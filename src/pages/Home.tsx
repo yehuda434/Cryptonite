@@ -38,7 +38,6 @@ const Home: React.FC = () => {
           <p className="section-desc">
         סמן/י את המטבעות המועדפים עליך כדי לצפות בדוחות בזמן אמת ולקבל המלצות מבוססות בינה מלאכותית
           </p>
-          <p className="section-desc"> (שים לב כי לצורך יציבות המערכת נתוני המטבעות יעודנו כל 10 דק׳) </p>
         </div>
 
         {loading && coins.length === 0 ? (
